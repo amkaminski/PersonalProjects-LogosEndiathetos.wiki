@@ -1,0 +1,13 @@
+# Welcome to Logos Endiathetos! 
+These are my ongoing projects to examine the macro designs beneath writing and material culture --Drawing upon Plato's theory of the [forms](https://en.wikipedia.org/wiki/Theory_of_forms) and indulgin my curiosity.
+
+## Ongoing Projects
+
+### Narrative Structure (2020 (Planning Stage))
+The intent of this project is to discern whether or not sentence structure of a stand-alone narrative (no sequels- yet) can be indicative of plot structure when observed in terms of variance. Sentence structure can be broken down in terms of word types identified by tokens ([nltk](https://www.nltk.org/)), when viewed on a principle components graph my hypothesis is that sentences will at least shift from present statements of 'what is' and future statements of 'what will be' to present statements and past statements of 'what was' as characters process the plot climax in their reflections.
+
+### Temple Layout Analyzer (2019- pres)
+Processes hand-annotated images of Ionic/Doric temple layout from the Hellenistic Period (323 - 31 BC). During this period authors touched on an intellectual movement of architects who drew upon the concept of Plato's Forms by incorporating layers of geometrical shapes based on sequential ratios (ie 3:4:5 Pythagorean Ratios). I wrote a script that superimposes images based on these ratios to confirm the presence of this design movement in several temples, and influence in others.
+
+### Achilles Reader (2018 - pres)
+Examines the [Illiad](https://en.wikipedia.org/wiki/The_Illiad), measuring the perceptions of Achilles by other characters and how these change throughout the course of the narrative.
