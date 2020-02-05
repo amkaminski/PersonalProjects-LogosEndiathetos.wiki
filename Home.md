@@ -1,5 +1,5 @@
 # Welcome to Logos Endiathetos! 
-These are my ongoing projects to examine the macro designs beneath writing and material culture --Drawing upon Plato's theory of the [forms](https://en.wikipedia.org/wiki/Theory_of_forms) and indulging my curiosity.
+These are my ongoing projects to examine patterns and structure underlying writing and material culture (Ancient for the most part) --Drawing upon Plato's theory of the [forms](https://en.wikipedia.org/wiki/Theory_of_forms) and indulging my curiosity.
 
 ## Ongoing Projects
 
