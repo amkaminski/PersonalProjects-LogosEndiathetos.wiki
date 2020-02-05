@@ -1,3 +1,3 @@
-##Overview
+## Overview
 
 The Illiad is one of my favorite stories- in part because Troy is one of my favorite movies ngl, Achilles' finesse in that movie is how I wanna be- for the most part because of how Achilles, the main character, becomes a focal point not just for the reader but for the other characters' as well. The Greek Gods behaved like archetypes, emulating what 'mortals' conceived of as perfection in distinct fields (i.e. Love, Craftsmanship, War, etc) and Achilles was the greatest warrior in a martial-backed patriarchal society. He was pre-established as the archetypal warrior with a decorated military history and so within and outside of combat he had the intense focus, in some cases reverence of his fellow mortals. This was the first story where I distinctly observed **Achilles becoming the nexus of the story**- being a subject of not only narrative focus but the characters' attention as well. 
