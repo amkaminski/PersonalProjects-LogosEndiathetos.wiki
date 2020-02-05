@@ -19,5 +19,8 @@ The Iliad portrays its characters grappling with several themes throughout, them
 
 
 
+## Procedure
+
+The Iliad was downloaded from the Perseus Project3 in XML. It was separated into its 24 books and examined with a program written in python script that utilized a Natural Language Processor. The program identified all sentences that mentioned Achilles and compared the adjectives associated with him to a list of positive and a list of negative ones. If the adjective matched any of the words in either list it was counted as either a positive or negative occurrence. For each book the program returned a total for positive and negative adjectives, which can then be subject to interpretation. 
 
 
