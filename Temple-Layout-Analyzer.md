@@ -53,7 +53,7 @@ As depicted in Temple A (Fig. 1) parts of the circles derived from the Pythagore
 
 ![](https://github.com/amkaminski/PersonalProjects-Logos-Endiathetos-/blob/master/TempleLayout_Analyzer/temple_figThree.png)
 
-https://github.com/amkaminski/PersonalProjects-Logos-Endiathetos-/blob/master/TempleLayout_Analyzer/temple_figFour.png
+![](https://github.com/amkaminski/PersonalProjects-Logos-Endiathetos-/blob/master/TempleLayout_Analyzer/temple_figFour.png)
 
 
 
