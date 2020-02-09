@@ -10,5 +10,5 @@ The intent of this project is to discern whether or not sentence structure of a 
 Processes hand-annotated images of Ionic/Doric temple layout from the Hellenistic Period (323 - 31 BC). During this period authors touched on an intellectual movement of architects who drew upon the concept of Plato's Forms by incorporating layers of geometrical shapes based on sequential ratios (ie 3:4:5 Pythagorean Ratios). I wrote a script that superimposes images based on these ratios to confirm the presence of this design movement in several temples, and influence in others.
 
 ### Achilles Reader (2018 - pres)
-Check out script [Here](https://github.com/amkaminski/PersonalProjects-Logos-Endiathetos-/blob/master/Illiad_Reader/AchillesReaderIII_Annotated.py)  
+Check out latest iteration [Here](https://github.com/amkaminski/PersonalProjects-Logos-Endiathetos-/blob/master/Illiad_Reader/AchillesReaderIII_Annotated.py)  
 Examines the [Iliad](https://en.wikipedia.org/wiki/The_Illiad), measuring the perceptions of Achilles by other characters and how these change throughout the course of the narrative. This was a relatively simple process of tracking positive and negative adjectives associated with 'Achilles' or 'son of Peleus' throughout and comparing frequencies of each per chapter.
