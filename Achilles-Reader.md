@@ -12,7 +12,7 @@ The Iliad is one of my favorite stories- in part because Troy is one of my favor
 
 ## Hypothesis
 
-As the greatest Greek warrior Achilles was beholden to many, friend and enemy alike. This makes for a wide variety of perceptions throughout the story. When observed, the data gleaned from the procedure can demonstrate an approximate perception of Achilles as he progresses through the story, and the war itself as he is integral to many of the conflicts. My prediction is that the more that Achilles fights perceptions will begin to skew in a less positive and more negative light as the horror of war and killing is regarded. 
+As the greatest Greek warrior Achilles was beholden by many, friend and enemy alike. This makes for a wide variety of perceptions throughout the story. When observed, the data gleaned from the procedure can demonstrate an approximate perception of Achilles as he progresses through the story, and the war itself as he is integral to many of the conflicts. My prediction is that the more that Achilles fights perceptions will begin to skew in a less positive and more negative light as the horror of war and killing is regarded. 
 
 
 ## What is the _Iliad_?
