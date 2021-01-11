@@ -3,6 +3,9 @@ These are my ongoing projects to examine patterns and structure underlying writi
 
 ## Projects
 
+### Phrase Segmentation (2020)
+Detecting punctuation in audio is a difficult task. Speech-to-Text technology is effective and accessible for free, the caveat is that punctuation is not as readily detectable yet it is increasingly in demand as people wish to continue to [write hands free] (https://www.theverge.com/2020/2/7/21127852/google-speech-voice-to-text-ai-punctuation). I believe that this will become more and more in demand as the technology applications are recognized- court stenography, formal meeting transcription and other areas where posterity on the spoken word relies on its written form.
+
 ### Narrative Structure (2020 (Planning Stage))
 The intent of this project is to discern whether or not sentence structure of a stand-alone narrative (no sequels- yet) can be indicative of plot structure when observed in terms of variance. Sentence structure can be broken down in terms of word types identified by tokens ([nltk](https://www.nltk.org/)), when viewed on a principle components graph my hypothesis is that sentences will at least shift noticeably from present statements of 'what is' and future statements of 'what will be' to present statements and past statements of 'what was' as characters process the plot climax in their reflections.
 
